@@ -1,0 +1,52 @@
+cd ~/Development/AI_ML
+
+python3 -m venv .venv
+
+source .venv/bin/activate
+
+python -m pip install --upgrade pip
+
+python -m pip install numpy pandas seaborn matplotlib scikit-learn
+
+Install Streamlit
+python -m pip install streamlit
+
+Verify Streamlit
+python -m streamlit --version
+
+Install Joblib
+python -m pip install joblib
+
+Verify installation
+python -c "import streamlit, joblib, numpy, pandas, sklearn; print('All dependencies installed successfully!')"
+
+Install Scikit-learn
+python -m pip install scikit-learn
+
+Step 4: Run your Streamlit application
+For Streamlit applications, use:
+python -m streamlit run app.py
+
+Save dependencies
+Once everything is installed:
+python -m pip freeze > requirements.txt
+
+Find whether the model already exists
+Run this command:
+cd ~/Development/AI_ML
+
+find . -name "*.pkl"
+
+
+Follow the Step in run the Application
+
+cd ~/Development/AI_ML/APP
+
+source .venv/bin/activate
+
+python train_model.py
+
+Start your Streamlit application
+After successful training:
+python -m streamlit run app.py
+
